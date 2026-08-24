@@ -70,30 +70,11 @@ flowchart TD
 
 ---
 
-## 🤖 Yapay Zeka Karar Akışı (AI Decision Flow)
-
-Bilgisayarın en uygun hamleyi belirleme algoritması:
-
-```mermaid
-flowchart LR
-    A["🤖 Bilgisayar Sırası"] --> B{"1. Hamlede Kazanabilir mi?"}
-    B -- Evet --> C["Kazanma Hamlesini Yap"]
-    B -- Hayır --> D{"2. Oyuncu Bir Sonraki Hamlede Kazanabilir mi?"}
-    D -- Evet --> E["Oyuncunun Kazanmasını Engelle (Blokla)"]
-    D -- Hayır --> F{"3. Merkez Hücre Boş mu?"}
-    F -- Evet --> G["Merkeze Yerleş"]
-    F -- Hayır --> H["Rastgele Boş Köşe / Kenar Seç"]
-```
-
----
-
 ## ✨ Temel Özellikler
 
 * 🎮 **Tek Oyunculu Deneyim:** Bilgisayar yapay zekasına karşı doğrudan mücadele.
-* 🧠 **Karar Destekli AI:** Sadece rastgele oynamak yerine kazanma ve bloklama fırsatlarını değerlendiren algoritma.
 * ⚡ **Ultra Hafif & Yüksek Hız:** C dilinin doğrudan donanım optimizasyonu sayesinde sıfır gecikmeli konsol deneyimi.
 * 💻 **Platform Bağımsız Derleme:** GCC, Clang veya MSVC destekleyen tüm işletim sistemlerinde (Windows, Linux, macOS) derlenebilir.
-* 🧼 **Temiz ve Modüler Kod Tabanı:** Fonksiyonel ayrım ile C programlama öğrenenler için anlaşılır yapı.
 
 ---
 
