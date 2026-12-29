@@ -17,7 +17,7 @@ Konsolda bilgisayara karşı oynanan, C ile yazılmış klasik X-O-X oyunu. Oyun
 Proje Windows'ta Dev-C++ 5.11 (MinGW GCC 4.9.2) ile geliştirilmiştir.
 
 ```bash
-git clone https://github.com/UmutGuvenUslu/C-Tic-Tac-Toe-Tek-Oyunculu.git
+git clone https://github.com/UmutGuvenUslu/tic-tac-toe-c.git
 ```
 
 `tic tac toe tek kisi.dev` dosyasını Dev-C++ ile açıp derleyin ve çalıştırın.
