@@ -1,0 +1,10 @@
+# Build output
+*.o
+*.exe
+
+# Dev-C++
+*.layout
+
+# OS files
+.DS_Store
+Thumbs.db
